@@ -1,0 +1,1 @@
+document.querySelector('.menu-btn')?.addEventListener('click',()=>document.querySelector('.navlinks')?.classList.toggle('open'));document.querySelectorAll('[data-count]').forEach(el=>{const t=+el.dataset.count||0;let c=0;const s=Math.max(8,Math.round(900/(t||1)));const tick=()=>{c=Math.min(t,c+Math.ceil(t/18)||1);el.textContent=c; if(c<t) setTimeout(tick,s);};tick();});
